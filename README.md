@@ -17,4 +17,4 @@ Loose (Loose Strand): Slackened or untwisted cable strands disrupting the unifor
 
 By combining normal-light and low-light imagery with fine-grained multi-class annotations, this dataset serves as a practical benchmark for training and evaluating object detection models—particularly for industrial defect inspection, small-target detection, and low-light image enhancement in oilfield and geophysical logging operations.
 
-Our dataset can be downloaded via Baidu Netdisk: [https://pan.baidu.com/s/1F5IptX_vCtXYmNMKxHQJvA?pwd=365h]. (Extraction Code: `365h`)
+Our dataset can be downloaded via Baidu Netdisk: [https://pan.baidu.com/s/1g1xDKTUN1WoaKpV3wHqLog?pwd=365h]. (Extraction Code: `365h`)
